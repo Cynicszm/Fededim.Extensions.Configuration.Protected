@@ -106,8 +106,8 @@ jobs:
  
       - name: Test Results Summary
         uses: dorny/test-reporter@v1
+        if: always()
         with:
-          artifact: test-artifacts          # artifact name
           name: XUnit Tests                 # Name of the check run which will be created
-          path: '**/*.trx'                  # Path to test results (inside artifact .zip)
+          path: 'Fededim.Extensions.Configuration.Protected.DataProtectionAPITest/TestResults/*.trx'  # Path to test results in the workspace
           reporter: dotnet-trx              # Format of test results    

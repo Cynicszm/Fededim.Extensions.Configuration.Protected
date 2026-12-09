@@ -20,3 +20,8 @@ Use these rules:
 - Use articles ("the", "a") where English needs them.
 - Use a list for steps and for more than three items.
 - Do not change technical names (types, packages, properties and commands).
+
+## Commits and pull requests
+
+- Do not add a `Co-Authored-By` line for Claude to commit messages.
+- Do not add a "Generated with Claude Code" line or other AI attribution to commit messages or pull request descriptions.
